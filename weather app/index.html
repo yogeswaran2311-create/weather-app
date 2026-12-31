@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+
+    <h1>🌤️ Weather App</h1>
+
+    <form id="search-form">
+        <label for="city">Enter city name</label>
+
+        <div class="search-bar">
+            <input type="text" id="city"
+                   placeholder="Search city" required>
+            <button type="submit">Search</button>
+        </div>
+    </form>
+
+    <section class="current-weather">
+        <h2>Coimbatore, India</h2>
+        <div class="weather-icon">⛅</div>
+        <h2 class="current-temp">28°C</h2>
+        <p>Partly Cloudy</p>
+
+        <div class="weather-details">
+            <p>💨 Wind: 12 km/h</p>
+            <p>💧 Humidity: 65%</p>
+        </div>
+    </section>
+
+    <section class="forecast">
+        <h2>7-Day Forecast</h2>
+
+        <div class="forecast-row">
+
+            <article class="forecast-card">
+                <h3>Mon</h3>
+                <p class="icon">☀️</p>
+                <p>30°C / 22°C</p>
+            </article>
+
+            <article class="forecast-card">
+                <h3>Tue</h3>
+                <p class="icon">⛅</p>
+                <p>29°C / 21°C</p>
+            </article>
+
+            <article class="forecast-card">
+                <h3>Wed</h3>
+                <p class="icon">🌧️</p>
+                <p>26°C / 20°C</p>
+            </article>
+
+            <article class="forecast-card">
+                <h3>Thu</h3>
+                <p class="icon">☁️</p>
+                <p>27°C / 21°C</p>
+            </article>
+
+            <article class="forecast-card">
+                <h3>Fri</h3>
+                <p class="icon">☀️</p>
+                <p>31°C / 23°C</p>
+            </article>
+
+            <article class="forecast-card">
+                <h3>Sat</h3>
+                <p class="icon">🌦️</p>
+                <p>28°C / 22°C</p>
+            </article>
+
+            <article class="forecast-card">
+                <h3>Sun</h3>
+                <p class="icon">☀️</p>
+                <p>30°C / 22°C</p>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
